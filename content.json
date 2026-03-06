@@ -1,0 +1,32 @@
+{
+  "business_name": "Family Plumbing & Rooter",
+  "owners": "Emmett and Sabrina Olvera",
+  "master_plumber": "Emmett Olvera, Master Journeyman Plumber",
+  "phone": "(949) 648-6645",
+  "email": "info@familyplumbingoc.com",
+  "address": "1835 Newport Blvd A109-510, Costa Mesa, CA 92627",
+  "license": "CSLB #1053080",
+  "founded": "2014",
+  "hours": null,
+  "services": [
+    "Drain & Sewer Cleaning",
+    "Trenchless Pipe Repair",
+    "Leak Detection",
+    "Gas Line Repairs",
+    "Faucet & Fixture Repair",
+    "Water Heater Service",
+    "Sewer Line Repair",
+    "Clogged Drains"
+  ],
+  "about": "Family-owned and operated plumbing service in Costa Mesa, CA. Established 2014. Owned by Emmett and Sabrina Olvera. Emmett is a licensed Master Journeyman Plumber. Licensed and bonded (CSLB #1053080). Serving Newport Beach, Costa Mesa, and surrounding Orange County areas. Flexible scheduling including evenings and weekends. All repairs backed by warranty.",
+  "service_areas": ["Costa Mesa", "Newport Beach", "Orange County"],
+  "testimonials": [],
+  "team_members": [],
+  "social_links": {},
+  "brand_colors": {
+    "primary": "#1a4d7a",
+    "secondary": "#0d3358"
+  },
+  "images_downloaded": [],
+  "scraping_notes": "Original site (familyplumbingoc.com) returns 403 Forbidden. No images could be downloaded. Site uses Thryv template. Content sourced from task description and web search results (HomeAdvisor, BBB, NextDoor listings)."
+}
